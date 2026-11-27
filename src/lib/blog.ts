@@ -60,6 +60,7 @@ import heartRacingAfterAlcohol from "@/content/blog/why-is-my-heart-racing-after
 import whatHappensAfterAlcoholScreening from "@/content/blog/what-happens-after-alcohol-screening";
 import canAlcoholMakeAcidRefluxWorse from "@/content/blog/can-alcohol-make-acid-reflux-worse";
 import stayingWithFamilyWhenNotDrinking from "@/content/blog/staying-with-family-when-not-drinking";
+import morningAfterThanksgiving from "@/content/blog/morning-after-thanksgiving-drinking-goals";
 
 export type BlogSection =
   | {
@@ -132,6 +133,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+   morningAfterThanksgiving,
    stayingWithFamilyWhenNotDrinking,
   canAlcoholMakeAcidRefluxWorse,
   whatHappensAfterAlcoholScreening,
