@@ -118,6 +118,18 @@ const yourGlassOfWineMightBeMoreThanOneDrink: BlogPost = {
     },
     {
       "type": "heading",
+      "text": "How many standard drinks are in a bottle of wine?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A typical 750 mL bottle of wine contains about 25.4 U.S. fluid ounces. At 12% ABV, that works out to approximately five U.S. standard drinks. At 15% ABV, the same bottle contains about 6.3 standard drinks."
+    },
+    {
+      "type": "paragraph",
+      "text": "A 750 mL bottle provides about five 5-ounce pours, but the number of standard drinks depends on the wine's strength. Bottle size, serving size and alcohol content are three different things."
+    },
+    {
+      "type": "heading",
       "text": "The Wineglass Isn't a Measuring Cup"
     },
     {
@@ -235,6 +247,11 @@ const yourGlassOfWineMightBeMoreThanOneDrink: BlogPost = {
       "type": "faq",
       "question": "How many standard drinks are in a glass of wine?",
       "answer": "It depends on the pour and its alcohol by volume, or ABV. Five U.S. fluid ounces of wine at 12% ABV contains about one U.S. standard drink. An eight-ounce pour at 15% contains about two."
+    },
+    {
+      "type": "faq",
+      "question": "How many standard drinks are in a bottle of wine?",
+      "answer": "A typical 750 mL bottle contains approximately five U.S. standard drinks at 12% ABV, or about 6.3 at 15% ABV. The total depends on both bottle volume and alcohol strength."
     },
     {
       "type": "faq",
