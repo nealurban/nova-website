@@ -136,7 +136,6 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   thanksgivingEveWithoutDrinking,
    morningAfterThanksgiving,
-   thanksgivingEveWithoutDrinking,
    stayingWithFamilyWhenNotDrinking,
   canAlcoholMakeAcidRefluxWorse,
   whatHappensAfterAlcoholScreening,
