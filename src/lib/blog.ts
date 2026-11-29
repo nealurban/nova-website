@@ -62,6 +62,7 @@ import canAlcoholMakeAcidRefluxWorse from "@/content/blog/can-alcohol-make-acid-
 import stayingWithFamilyWhenNotDrinking from "@/content/blog/staying-with-family-when-not-drinking";
 import morningAfterThanksgiving from "@/content/blog/morning-after-thanksgiving-drinking-goals";
 import thanksgivingEveWithoutDrinking from "@/content/blog/thanksgiving-eve-without-drinking";
+import thanksgivingWithoutDrinking from "@/content/blog/thanksgiving-without-drinking";
 
 export type BlogSection =
   | {
@@ -134,6 +135,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  thanksgivingWithoutDrinking,
   thanksgivingEveWithoutDrinking,
    morningAfterThanksgiving,
    stayingWithFamilyWhenNotDrinking,
