@@ -63,6 +63,7 @@ import stayingWithFamilyWhenNotDrinking from "@/content/blog/staying-with-family
 import morningAfterThanksgiving from "@/content/blog/morning-after-thanksgiving-drinking-goals";
 import thanksgivingEveWithoutDrinking from "@/content/blog/thanksgiving-eve-without-drinking";
 import thanksgivingWithoutDrinking from "@/content/blog/thanksgiving-without-drinking";
+import holidayBrunchWithoutMimosas from "@/content/blog/holiday-brunch-without-mimosas";
 
 export type BlogSection =
   | {
@@ -135,6 +136,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  holidayBrunchWithoutMimosas,
   thanksgivingWithoutDrinking,
   thanksgivingEveWithoutDrinking,
    morningAfterThanksgiving,
