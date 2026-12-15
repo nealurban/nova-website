@@ -244,6 +244,11 @@ const alcoholAndColdMedicine: BlogPost = {
       "text": "Frequently Asked Questions"
     },
     {
+  "type": "faq",
+  "question": "How long after taking cold medicine or cough syrup can you drink alcohol?",
+  "answer": "There is no universal safe waiting period. Products sold under brand names such as Robitussin and Coricidin can contain different active ingredients, and alcohol and medicines can interact even when taken at different times. Check the Drug Facts label and ask a pharmacist about your exact product, dose and timing. If you have already consumed alcohol, tell the pharmacist how much and when. Do not assume that waiting a few hours makes the combination safe."
+},
+    {
       "type": "faq",
       "question": "Does this apply to beer and wine, or only liquor?",
       "answer": "The interaction concern is alcohol, not the style of drink. Beer, wine and spirits all need to be considered when following a medicine’s alcohol warning. Describe what and how much you drank when asking for advice."
