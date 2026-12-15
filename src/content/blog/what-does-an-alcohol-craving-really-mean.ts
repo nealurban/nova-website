@@ -1155,6 +1155,12 @@ const whatDoesAnAlcoholCravingReallyMean: BlogPost = {
       text: "Frequently Asked Questions",
     },
     {
+  type: "faq",
+  question: "What does it mean when you say “I need a drink”?",
+  answer:
+    "The phrase “I need a drink” is often used to express stress, frustration, or a desire to unwind. When the feeling occurs repeatedly, it may also reflect a learned drinking habit, a desire for emotional relief, or an alcohol craving. It does not automatically mean you have alcohol use disorder. Paying attention to when the thought appears and what you hope a drink will change can help you better understand the urge.",
+},
+    {
       type: "faq",
       question: "Why am I suddenly craving alcohol?",
       answer:
