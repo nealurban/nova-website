@@ -69,6 +69,7 @@ import alcoholStuffyNose from "@/content/blog/why-does-alcohol-make-my-nose-stuf
 import alcoholFreeHolidayGiftWrappingParty from "@/content/blog/alcohol-free-holiday-gift-wrapping-party";
 import supportSomeoneChangingTheirDrinking from "@/content/blog/support-someone-changing-their-drinking";
 import alcoholFreeNewYearsEveEarlyCountdown from "@/content/blog/alcohol-free-new-years-eve-early-countdown";
+import doesAlcoholWarmYouUpInColdWeather from "@/content/blog/does-alcohol-warm-you-up-in-cold-weather";
 
 export type BlogSection =
   | {
@@ -141,6 +142,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  doesAlcoholWarmYouUpInColdWeather,
   alcoholFreeNewYearsEveEarlyCountdown,
   supportSomeoneChangingTheirDrinking,
   alcoholFreeHolidayGiftWrappingParty,
