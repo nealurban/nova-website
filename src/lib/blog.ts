@@ -71,6 +71,7 @@ import supportSomeoneChangingTheirDrinking from "@/content/blog/support-someone-
 import alcoholFreeNewYearsEveEarlyCountdown from "@/content/blog/alcohol-free-new-years-eve-early-countdown";
 import doesAlcoholWarmYouUpInColdWeather from "@/content/blog/does-alcohol-warm-you-up-in-cold-weather";
 import canAlcoholMakeSnoringWorse from "@/content/blog/can-alcohol-make-snoring-worse";
+import firstAlcoholFreeEventAlone from "@/content/blog/first-alcohol-free-event-alone";
 
 export type BlogSection =
   | {
@@ -143,6 +144,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  firstAlcoholFreeEventAlone,
   canAlcoholMakeSnoringWorse,
   doesAlcoholWarmYouUpInColdWeather,
   alcoholFreeNewYearsEveEarlyCountdown,
